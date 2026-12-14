@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Моят първи проект</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 16px;
+      line-height: 1.6;
+      background-color: #f6f8fa;
+      color: #1f2328;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #d0d7de;
+      border-radius: 10px;
+      padding: 24px;
+    }
+    button {
+      background-color: #1f883d;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 16px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1a7f37;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Здравей, GitHub!</h1>
+    <p>Това е първата ми страница в хранилището <strong>uch-proekt</strong>.</p>
+    <button id="clickBtn">Натисни ме</button>
+    <p id="counter">Натискания: 0</p>
+  </div>
+
+  <script>
+    let count = 0;
+    const btn = document.getElementById("clickBtn");
+    const counter = document.getElementById("counter");
+
+    btn.addEventListener("click", () => {
+      count += 1;
+      counter.textContent = `Натискания: ${count}`;
+    });
+  </script>
+</body>
+</html>
